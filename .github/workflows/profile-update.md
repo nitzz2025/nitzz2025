@@ -1,5 +1,6 @@
 ---
 name: SOC-Profile-Maintainer
+engine: gemini
 on: workflow_dispatch
 ---
 
