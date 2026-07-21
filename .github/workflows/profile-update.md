@@ -3,7 +3,9 @@ name: SOC-Profile-Maintainer
 engine: antigravity
 secrets:
   ANTIGRAVITY_API_KEY: ${{ secrets.ANTIGRAVITY_API_KEY }}
-max-ai-credits: 800
+max-ai-credits: 400
+safe-outputs:
+  report-failure-as-issue: false
 on: workflow_dispatch
 ---
 
