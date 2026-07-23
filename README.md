@@ -12,4 +12,6 @@ Welcome to my profile! I am a Cybersecurity Operations Analyst specializing in t
 
 ## 👨‍💻 Professional Overview
 
+High-capacity cybersecurity professional leveraging a **hybrid background of 8 years in technical instruction/education** paired with **2 years of intensive technical execution in cybersecurity operations**. Proven track record in threat detection, log analysis, digital forensics, and incident handling.
+
 Passionate Security Operations Center (SOC) Analyst with experience in monitoring, detecting, and responding to cyber threats across enterprise environments. Skilled in conducting threat hunting campaigns, analyzing complex security events, automating incident response workflows, and strengthening security posture through detection engineering.
