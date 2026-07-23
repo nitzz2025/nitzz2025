@@ -37,7 +37,7 @@ jobs:
           
           aider README.md threat_intel.xml \
             --model openrouter/meta-llama/llama-3-8b-instruct:free \
-            --no-repo-map \
+            --map-tokens 0 \
             --yes \
             --message "You are a master-level DevSecOps AI. Read 'threat_intel.xml'. Extract the 3 most recent cybersecurity advisories. Generate a professional Markdown table with headers: 'Severity', 'Threat Directive', and 'Publish Date'. Determine Severity based on context (e.g., Critical for exploits). Inject this table EXACTLY between the <!-- SOC_START --> and <!-- SOC_END --> tags in README.md. Do not modify, delete, or hallucinate any other content outside of those tags in README.md. Execute file write immediately."
             
