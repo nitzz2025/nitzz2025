@@ -17,3 +17,4 @@ High-capacity cybersecurity professional leveraging a **hybrid background of 8 y
 Passionate Security Operations Center (SOC) Analyst with experience in monitoring, detecting, and responding to cyber threats across enterprise environments. Skilled in conducting threat hunting campaigns, analyzing complex security events, automating incident response workflows, and strengthening security posture through detection engineering.
 
 * **Hybrid Operations:** Blends deep educational pedagogy with real-world SOC workflows—translating complex security incidents into actionable threat intelligence and structured mitigation protocols.
+* **High-Throughput Execution:** Successfully managed concurrent engagements, including freelance security consulting at **IT Zone** executed in parallel with formal internship responsibilities to maximize delivery capacity.
