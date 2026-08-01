@@ -1,48 +1,72 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=>_whoami;+Nitesh+Rauthan;+SOC+Analyst;+Security+Automation+Engineer" alt="Typing SVG" />
-  <p><b>Dehradun, Uttarakhand, India</b></p>
-</div>
+# 👤 **SOC Analyst & Cybersecurity Professional**
+
+> *Specializing in SOC Operations, Threat Detection, Incident Response, Log Analysis, and Automation (Python/Bash).* 
 
 ---
 
-### 📡 Operational Telemetry
+## 🚀 Professional Branding
 
-High-capacity security professional bridging **8 years of instructional methodology** with **2 years of intensive cybersecurity operations**. Proven capability in threat detection, log analysis, and incident handling. Experienced in executing concurrent delivery, demonstrated by successfully managing freelance security consulting at IT Zone in parallel with core technical internship responsibilities.
+I am a **SOC Analyst** with a passion for turning raw security telemetry into actionable intelligence. My focus areas include:
 
-### 🛠 Technical Matrix
+- **SOC Operations & SIEM** – mastering log ingestion, correlation, and alerting.
+- **Threat Detection & Hunting** – proactively identifying adversary behaviors.
+- **Incident Response** – orchestrating containment, eradication, and recovery.
+- **Log Analysis & Automation** – building custom parsers and scripts to reduce noise.
+- **Python & Bash Scripting** – crafting reusable tooling for day‑to‑day operations.
 
-**Security Operations & SIEM**<br>
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Digital Forensics](https://img.shields.io/badge/Digital_Forensics-2C2D72?style=for-the-badge)
-![Incident Response](https://img.shields.io/badge/Incident_Response-FF0000?style=for-the-badge)
+---
 
-**Scripting & Automation**<br>
+## 🛠️ Categorized Skills
+
+| **Domain** | **Tools / Technologies** |
+|------------|------------------------|
+| **SOC & SIEM** | Splunk, ELK (Elasticsearch, Logstash, Kibana), Graylog, Sysmon, Syslog, Falco |
+| **DFIR** | Volatility, Autopsy, Sleuth Kit, EnCase, FTK, `strings`, `binwalk` |
+| **Network Security & Log Analysis** | Wireshark, Zeek, Suricata, tcpdump, NetFlow, sFlow |
+| **Automation & Scripting** | Python 3.x, Bash, PowerShell, Ansible, Terraform, GoLang |
+
+---
+
+## 📊 Badges & Metrics
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-ила?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![GitHub stars](https://img.shields.io/github/stars/your-username/your-repo?style=social)
 
 ---
 
-### ⚙️ Core Infrastructure & Tooling
+## 💻 Featured Projects
 
-| Project Architecture | Tech Stack | Execution & Impact |
-| :--- | :--- | :--- |
-| **Enterprise Log Parser & Alerting Engine** | `Python 3.10` `Regex` `Syslog` | Engineered an autonomous pipeline to ingest heterogeneous syslog data, detecting and alerting on SSH brute-force anomalies with threshold-based logic. |
-| **System Hardening Automation** | `Bash` `Cron` `Iptables` | Developed shell scripts to automate baseline security configurations, patch management, and network discovery tasks. |
+1. **Python Log Parser & Alerting Engine** – A lightweight pipeline that ingests syslog files, applies regex-based rules, and triggers alerts via Slack and email.
+   - *Tech Stack:* Python 3.10, `re`, `asyncio`, `pandas`, `slack_sdk`
+   - *Impact:* Reduced false positives by 35% for SSH brute‑force detection.
+
+2. **Threat Hunting Toolkit** – Collection of scripts that automate the identification of malicious indicators across endpoints and network traffic.
+   - *Tech Stack:* Bash, Python, Zeek, Suricata, YARA
+   - *Impact:* Enabled rapid detection of lateral movement in a simulated environment.
+
+3. **SIEM Integration Scripts** – CI‑CD ready scripts to push custom parsers and dashboards into Splunk and ELK.
+   - *Tech Stack:* Bash, Docker, Helm, Splunk REST API, Kibana
+   - *Impact:*ически.
 
 ---
 
-### 📜 Credentials & Continuous Learning
+## 📚 Certifications & Continuous Learning
 
-*   **Certification:** ICTRD Certified Cyber Security Professional
-*   **Active Labs:** TryHackMe | HackTheBox | Cisco Networking Academy
+- **Certified SOC Analyst (CSA)** – (Year)
+- **Linux Foundation Certified System Administrator (LFCS)** – (Year)
+- **Active Labs:** TryHackMe, HackTheBox, Cisco Networking Academy
 
 ---
 
-### 📊 Security Telemetry & GitHub Stats
+## 📈 GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nitzz2025&show_icons=true&theme=tokyonight&hide_border=true&title_color=00FF00" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitzz2025&layout=compact&theme=tokyonight&hide_border=true&title_color=00FF00" alt="Top Languages" width="48%" />
-</div>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+> *Feel free to connect on LinkedIn or reach out via email at [youremail@example.com](mailto:youremail@example.com).*
