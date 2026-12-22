@@ -68,4 +68,4 @@ I am a **SOC Analyst** with a passion for turning raw security telemetry into ac
 
 ---
 
-> *Feel free to connect on LinkedIn or reach out via email at [youremail@example.com](mailto:youremail@example.com).*
+> *Feel free to connect on [LinkedIn](https://www.linkedin.com/in/nitesh-rauthan-cybersec) or reach out via [E-mail](mailto:nitesh.rauthan30@gmail.com).*
