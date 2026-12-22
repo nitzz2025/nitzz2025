@@ -61,11 +61,4 @@ I am a **SOC Analyst** with a passion for turning raw security telemetry into ac
 
 ---
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 > *Feel free to connect on [LinkedIn](https://www.linkedin.com/in/nitesh-rauthan-cybersec) or reach out via [E-mail](mailto:nitesh.rauthan30@gmail.com).*
