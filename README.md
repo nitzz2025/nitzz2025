@@ -50,14 +50,13 @@ I am a **SOC Analyst** with a passion for turning raw security telemetry into ac
 
 3. **SIEM Integration Scripts** – CI‑CD ready scripts to push custom parsers and dashboards into Splunk and ELK.
    - *Tech Stack:* Bash, Docker, Helm, Splunk REST API, Kibana
-   - *Impact:*ически.
 
 ---
 
 ## 📚 Certifications & Continuous Learning
 
-- **Certified SOC Analyst (CSA)** – (Year)
-- **Linux Foundation Certified System Administrator (LFCS)** – (Year)
+- **Certified SOC Analyst (CSA)** 
+- **Linux Foundation Certified System Administrator (LFCS)** 
 - **Active Labs:** TryHackMe, HackTheBox, Cisco Networking Academy
 
 ---
